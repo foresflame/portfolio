@@ -504,6 +504,13 @@ story.append(Spacer(1, 12))
 
 contact_data = [[
     [
+        Paragraph('CORREO', SECTION_LABEL),
+        Paragraph(
+            '<a href="mailto:vazqueze28@gmail.com">vazqueze28@gmail.com</a>',
+            st('Lnk1', fontName='Helvetica-Bold', fontSize=9, leading=12,
+               textColor=BLACK, underline=True)
+        ),
+        Spacer(1, 8),
         Paragraph('UBICACIÓN', SECTION_LABEL),
         Paragraph('Mérida, Yucatán<br/>México', BODY),
     ],
@@ -512,13 +519,23 @@ contact_data = [[
         Paragraph(
             '<a href="https://linkedin.com/in/jorge-ezequiel-uc-vazquez-bab496212/">'
             'linkedin.com/in/jorge-ezequiel-uc-vazquez</a>',
-            st('Lnk', fontName='Helvetica', fontSize=9, leading=12,
+            st('Lnk2', fontName='Helvetica', fontSize=9, leading=12,
+               textColor=BLACK, underline=True)
+        ),
+        Spacer(1, 8),
+        Paragraph('PORTAFOLIO', SECTION_LABEL),
+        Paragraph(
+            '<a href="https://foresflame.github.io/portfolio/">foresflame.github.io/portfolio</a>',
+            st('Lnk3', fontName='Helvetica', fontSize=9, leading=12,
                textColor=BLACK, underline=True)
         ),
     ],
     [
         Paragraph('MODALIDAD', SECTION_LABEL),
         Paragraph('Remoto · Presencial<br/>México y LATAM', BODY),
+        Spacer(1, 8),
+        Paragraph('TIEMPO DE RESPUESTA', SECTION_LABEL),
+        Paragraph('Menos de 24 horas', BODY),
     ],
 ]]
 ctbl = Table(contact_data, colWidths=[(PAGE_W - 4*cm)/3]*3)
