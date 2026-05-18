@@ -1,0 +1,1706 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge Ezequiel Uc Vázquez | Director Creativo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --black:    #000000;
+            --white:    #ffffff;
+            --gray-50:  #fafafa;
+            --gray-100: #f4f4f4;
+            --gray-200: #e6e6e6;
+            --gray-500: #8a8a8a;
+            --gray-700: #323232;
+            /* Brand accent block colors (VML-inspired) */
+            --mustard:  #C28A1F;
+            --teal:     #1A5C75;
+            --forest:   #2C5043;
+            --plum:     #5E1E5E;
+            --crimson:  #8B2929;
+            --sand:     #E8DDC8;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            font-weight: 400;
+            background: var(--white);
+            color: var(--black);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-feature-settings: "ss01" on, "cv11" on;
+        }
+
+        a { color: inherit; text-decoration: none; }
+        img { display: block; max-width: 100%; height: auto; }
+
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 3rem; }
+        .container-wide { max-width: 1600px; margin: 0 auto; padding: 0 3rem; }
+
+        /* ═══════════════════════════════════════════════
+           NAVIGATION
+        ═══════════════════════════════════════════════ */
+        nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 100;
+            padding: 1.5rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--black);
+            color: var(--white);
+            transition: background 0.4s ease;
+        }
+        nav.light {
+            background: var(--white);
+            color: var(--black);
+            border-bottom: 1px solid var(--gray-200);
+        }
+        .nav-logo {
+            font-family: 'Inter', sans-serif;
+            font-weight: 900;
+            font-size: 1.6rem;
+            letter-spacing: -0.04em;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            align-items: center;
+        }
+        .nav-menu a {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            transition: opacity 0.2s;
+        }
+        .nav-menu a:hover { opacity: 0.5; }
+        .nav-lang {
+            border: 1px solid currentColor;
+            padding: 0.45rem 0.9rem;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+        }
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+        .hamburger span {
+            width: 26px; height: 2px;
+            background: currentColor;
+            transition: all 0.3s;
+        }
+
+        /* ═══════════════════════════════════════════════
+           HERO — Black panel, big editorial
+        ═══════════════════════════════════════════════ */
+        .hero {
+            background: var(--black);
+            color: var(--white);
+            min-height: 100vh;
+            padding: 8rem 0 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero .container { position: relative; z-index: 2; }
+        .hero-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 2.5rem;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--gray-500);
+        }
+        .hero-eyebrow .dot {
+            width: 8px; height: 8px;
+            background: var(--mustard);
+            border-radius: 50%;
+            display: inline-block;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.6; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.55fr 1fr;
+            gap: 5rem;
+            align-items: stretch;
+        }
+        .hero-text { display: flex; flex-direction: column; justify-content: space-between; }
+        .hero h1 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(3rem, 7vw, 7rem);
+            line-height: 0.92;
+            letter-spacing: -0.045em;
+            margin-bottom: 3rem;
+        }
+        .hero h1 .light {
+            font-weight: 300;
+            font-style: italic;
+            opacity: 0.65;
+        }
+
+        /* Hero portrait */
+        .hero-portrait {
+            position: relative;
+            min-height: 560px;
+            background-image: url('jorge-perfil.jpeg');
+            background-size: cover;
+            background-position: center top;
+            filter: grayscale(0.15) contrast(1.05);
+        }
+        .hero-portrait::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,0.5) 100%);
+            pointer-events: none;
+        }
+        .hero-portrait-tag {
+            position: absolute;
+            bottom: 1.25rem; left: 1.25rem;
+            z-index: 2;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.95);
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+        .hero-portrait-tag::before {
+            content: '';
+            width: 24px; height: 1.5px;
+            background: var(--mustard);
+        }
+
+        .hero-bottom {
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 4rem;
+            align-items: flex-end;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .hero-lede {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: rgba(255,255,255,0.85);
+            font-weight: 400;
+            max-width: 560px;
+        }
+        .hero-lede strong { font-weight: 700; color: var(--white); }
+
+        .hero-cta-row {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: flex-start;
+        }
+        .btn-block {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.1rem 2rem;
+            background: var(--white);
+            color: var(--black);
+            border: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-block:hover { background: var(--mustard); color: var(--black); }
+        .btn-block.dark { background: var(--black); color: var(--white); border: 1px solid var(--white); }
+        .btn-block.dark:hover { background: var(--mustard); color: var(--black); border-color: var(--mustard); }
+        .btn-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--white);
+            position: relative;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid currentColor;
+            transition: color 0.2s;
+        }
+        .btn-link:hover { color: var(--mustard); }
+
+        /* Marquee ticker */
+        .ticker {
+            background: var(--black);
+            color: var(--white);
+            overflow: hidden;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding: 1.5rem 0;
+            white-space: nowrap;
+        }
+        .ticker-track {
+            display: inline-flex;
+            gap: 4rem;
+            animation: scroll 40s linear infinite;
+        }
+        .ticker-track span {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+            display: inline-flex;
+            align-items: center;
+            gap: 4rem;
+        }
+        .ticker-track span::after {
+            content: '✦';
+            color: var(--mustard);
+            font-weight: 400;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* ═══════════════════════════════════════════════
+           OFFICES — Photo + huge title overlay
+        ═══════════════════════════════════════════════ */
+        .offices {
+            position: relative;
+            background: var(--black);
+            color: var(--white);
+            padding: 8rem 0 6rem;
+            overflow: hidden;
+        }
+        .offices-photo {
+            position: absolute;
+            inset: 0;
+            opacity: 0.45;
+            background-size: cover;
+            background-position: center;
+            filter: grayscale(0.2) contrast(1.05);
+        }
+        .offices-photo::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.7) 100%);
+        }
+        .offices .container { position: relative; z-index: 2; }
+        .offices-eyebrow {
+            font-size: 0.8rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+            opacity: 0.9;
+        }
+        .offices h2 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(4rem, 11vw, 11rem);
+            line-height: 0.9;
+            letter-spacing: -0.045em;
+            margin-bottom: 0;
+        }
+
+        /* Office contact strip */
+        .office-strip {
+            background: var(--gray-100);
+            color: var(--black);
+            padding: 4rem 0;
+        }
+        .office-strip-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        .office-strip h3 {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            color: var(--gray-700);
+        }
+        .office-strip p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            color: var(--black);
+        }
+        .office-view {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: underline;
+            margin-top: 1rem;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        .office-socials {
+            display: flex;
+            gap: 1.2rem;
+        }
+        .office-socials a {
+            width: 44px; height: 44px;
+            border: 1px solid var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+        .office-socials a:hover { background: var(--black); color: var(--white); }
+        .office-socials svg { width: 18px; height: 18px; }
+
+        /* ═══════════════════════════════════════════════
+           ABOUT — Plain white section, generous text
+        ═══════════════════════════════════════════════ */
+        .about {
+            background: var(--white);
+            padding: 8rem 0;
+        }
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2.3fr;
+            gap: 4rem;
+        }
+        .about-label {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+        .about-body p {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            color: var(--black);
+            margin-bottom: 1.5rem;
+            font-weight: 400;
+        }
+        .about-body p:last-of-type { margin-bottom: 2.5rem; }
+        .about-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2.5rem;
+            margin-top: 3rem;
+            padding-top: 3rem;
+            border-top: 1px solid var(--gray-200);
+        }
+        .stat-block .num {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: 3.6rem;
+            line-height: 1;
+            letter-spacing: -0.04em;
+            margin-bottom: 0.6rem;
+        }
+        .stat-block .label {
+            font-size: 0.78rem;
+            font-weight: 500;
+            color: var(--gray-700);
+            line-height: 1.5;
+        }
+
+        /* ═══════════════════════════════════════════════
+           WORK — Case studies, alternating image + color block
+        ═══════════════════════════════════════════════ */
+        .work-intro {
+            background: var(--white);
+            padding: 6rem 0 3rem;
+        }
+        .work-intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 2.3fr;
+            gap: 4rem;
+            align-items: end;
+        }
+        .work-intro h2 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.6rem, 5vw, 4.5rem);
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+        }
+        .work-intro h2 .ital {
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .case-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+        .case {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-column: span 2;
+            min-height: 540px;
+        }
+        .case-visual {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .case-visual.cv-auto    { background: linear-gradient(135deg, #2a0a0a 0%, #5a1414 100%); }
+        .case-visual.cv-blas    { background: linear-gradient(135deg, #0a1828 0%, #1a3a5e 100%); }
+        .case-visual.cv-eme     { background: linear-gradient(135deg, #0a2818 0%, #1c5238 100%); }
+        .case-visual.cv-light   { background: linear-gradient(135deg, #1a1408 0%, #3e2e10 100%); }
+        .case-visual.cv-funeral { background: linear-gradient(135deg, #16091e 0%, #3a1858 100%); }
+        .case-visual.cv-acalai  { background: linear-gradient(135deg, #08252e 0%, #1a5a72 100%); }
+        .case-visual.cv-aurum   { background: linear-gradient(135deg, #0a0a0a 0%, #2a0808 50%, #6b0f0f 100%); }
+        .case-visual-content {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.8rem, 6vw, 6rem);
+            color: rgba(255,255,255,0.92);
+            letter-spacing: -0.04em;
+            line-height: 0.95;
+            text-align: center;
+            padding: 2rem;
+            text-transform: uppercase;
+        }
+        .case-visual-content .ital {
+            display: block;
+            font-style: italic;
+            font-weight: 300;
+            opacity: 0.7;
+            font-size: 0.4em;
+            margin-top: 1rem;
+            letter-spacing: -0.02em;
+            text-transform: none;
+        }
+        .case-visual-deco {
+            position: absolute;
+            top: 2rem; left: 2rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: rgba(255,255,255,0.6);
+        }
+        .case-info {
+            padding: 4rem 3.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+        .case-info.bg-mustard { background: var(--mustard); color: var(--black); }
+        .case-info.bg-teal    { background: var(--teal); color: var(--white); }
+        .case-info.bg-forest  { background: var(--forest); color: var(--white); }
+        .case-info.bg-plum    { background: var(--plum); color: var(--white); }
+        .case-info.bg-sand    { background: var(--sand); color: var(--black); }
+        .case-info.bg-black   { background: var(--black); color: var(--white); }
+
+        .case-client {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            opacity: 0.92;
+        }
+        .case-title {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.5rem, 4.5vw, 4rem);
+            line-height: 0.98;
+            letter-spacing: -0.04em;
+            margin-bottom: 1.5rem;
+        }
+        .case-desc {
+            font-size: 1rem;
+            line-height: 1.65;
+            opacity: 0.88;
+            max-width: 480px;
+            margin-bottom: 2rem;
+        }
+        .case-metric {
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.6rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+        .case-metric .big {
+            font-size: 2.4rem;
+            line-height: 1;
+            letter-spacing: -0.03em;
+        }
+        .case-metric .sm {
+            font-size: 0.78rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            opacity: 0.85;
+        }
+        .case-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            border-bottom: 1px solid currentColor;
+            padding-bottom: 0.4rem;
+            align-self: flex-start;
+            transition: opacity 0.2s;
+        }
+        .case-cta:hover { opacity: 0.6; }
+        .case-award {
+            position: absolute;
+            top: 2rem; right: 2rem;
+            width: 38px; height: 38px;
+            border: 1.5px solid currentColor;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+
+        /* Case alt layout (image on right) */
+        .case.reverse { direction: rtl; }
+        .case.reverse > * { direction: ltr; }
+
+        /* ═══════════════════════════════════════════════
+           EXPERIENCE — Timeline minimal
+        ═══════════════════════════════════════════════ */
+        .experience {
+            background: var(--gray-50);
+            padding: 8rem 0;
+        }
+        .exp-header {
+            display: grid;
+            grid-template-columns: 1fr 2.3fr;
+            gap: 4rem;
+            margin-bottom: 5rem;
+        }
+        .exp-header h2 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.6rem, 5vw, 4.5rem);
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+        }
+        .exp-header h2 .ital { font-style: italic; font-weight: 300; }
+
+        .exp-list { }
+        .exp-item {
+            display: grid;
+            grid-template-columns: 0.4fr 1.4fr 2fr 0.6fr;
+            gap: 3rem;
+            padding: 3rem 0;
+            border-top: 1px solid var(--black);
+            align-items: start;
+            transition: padding 0.3s;
+        }
+        .exp-item:last-child { border-bottom: 1px solid var(--black); }
+        .exp-item:hover { padding-left: 1rem; }
+        .exp-period {
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            color: var(--gray-700);
+        }
+        .exp-info h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: 1.8rem;
+            line-height: 1.1;
+            letter-spacing: -0.025em;
+            margin-bottom: 0.6rem;
+        }
+        .exp-info .company {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--gray-700);
+        }
+        .exp-desc {
+            font-size: 0.98rem;
+            line-height: 1.65;
+            color: var(--black);
+        }
+        .exp-desc strong { font-weight: 700; }
+        .exp-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+        .exp-tag {
+            font-size: 0.72rem;
+            padding: 0.3rem 0.7rem;
+            background: var(--white);
+            border: 1px solid var(--gray-200);
+            font-weight: 600;
+        }
+        .exp-arrow {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            font-size: 1.6rem;
+            color: var(--black);
+            transition: transform 0.3s;
+        }
+        .exp-item:hover .exp-arrow { transform: translateX(8px); }
+
+        /* ═══════════════════════════════════════════════
+           SKILLS — Lo que hacemos
+        ═══════════════════════════════════════════════ */
+        .skills {
+            background: var(--white);
+            padding: 8rem 0;
+        }
+        .skills-header {
+            display: grid;
+            grid-template-columns: 1fr 2.3fr;
+            gap: 4rem;
+            margin-bottom: 5rem;
+        }
+        .skills-header h2 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.6rem, 5vw, 4.5rem);
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+        }
+        .skills-header h2 .ital { font-style: italic; font-weight: 300; }
+        .skills-intro {
+            font-size: 1.15rem;
+            line-height: 1.7;
+            max-width: 640px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0;
+            border-top: 1px solid var(--black);
+            border-left: 1px solid var(--black);
+        }
+        .skill-cell {
+            border-right: 1px solid var(--black);
+            border-bottom: 1px solid var(--black);
+            padding: 2.5rem 2rem;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            background: var(--white);
+            transition: background 0.3s, color 0.3s;
+        }
+        .skill-cell:hover {
+            background: var(--black);
+            color: var(--white);
+        }
+        .skill-cell .num {
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            margin-bottom: 1.5rem;
+        }
+        .skill-cell h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            letter-spacing: -0.025em;
+            margin-bottom: 1.25rem;
+            line-height: 1.1;
+        }
+        .skill-cell ul {
+            list-style: none;
+            margin-top: auto;
+        }
+        .skill-cell li {
+            font-size: 0.86rem;
+            line-height: 1.6;
+            margin-bottom: 0.35rem;
+            font-weight: 400;
+        }
+
+        /* Industries band */
+        .industries {
+            background: var(--black);
+            color: var(--white);
+            padding: 5rem 0;
+            overflow: hidden;
+        }
+        .industries-eyebrow {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            opacity: 0.6;
+        }
+        .industries h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.2rem, 4.5vw, 4rem);
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+            max-width: 1200px;
+        }
+        .industries h3 .ital {
+            font-style: italic;
+            font-weight: 300;
+            opacity: 0.7;
+        }
+        .industries h3 .mustard { color: var(--mustard); }
+
+        /* ═══════════════════════════════════════════════
+           NEWS / EDUCATION — News-card style
+        ═══════════════════════════════════════════════ */
+        .news {
+            background: var(--white);
+            padding: 8rem 0;
+        }
+        .news-header {
+            display: grid;
+            grid-template-columns: 1fr 2.3fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            align-items: end;
+        }
+        .news-header h2 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(2.6rem, 5vw, 4.5rem);
+            line-height: 0.95;
+            letter-spacing: -0.04em;
+        }
+        .news-header h2 .ital { font-style: italic; font-weight: 300; }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem 2rem;
+        }
+        .news-card { }
+        .news-img {
+            aspect-ratio: 4 / 3;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .news-img.ni-edu1 { background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 100%); }
+        .news-img.ni-edu2 { background: linear-gradient(135deg, var(--mustard) 0%, #8a5d10 100%); }
+        .news-img.ni-edu3 { background: linear-gradient(135deg, var(--plum) 0%, #2a0a2a 100%); }
+        .news-img-text {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: 3.5rem;
+            color: rgba(255,255,255,0.95);
+            letter-spacing: -0.04em;
+            text-align: center;
+            line-height: 0.95;
+            padding: 1rem;
+        }
+        .news-eyebrow {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        .news-card h4 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+            margin-bottom: 1rem;
+        }
+        .news-card p {
+            font-size: 0.95rem;
+            color: var(--gray-700);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+        .news-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--black);
+        }
+        .news-link::after { content: '›'; font-size: 1.2rem; font-weight: 400; }
+
+        /* ═══════════════════════════════════════════════
+           CONTACT
+        ═══════════════════════════════════════════════ */
+        .contact {
+            background: var(--black);
+            color: var(--white);
+            padding: 8rem 0;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 6rem;
+            align-items: end;
+        }
+        .contact-eyebrow {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            color: var(--mustard);
+        }
+        .contact h2 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+            font-size: clamp(3rem, 7vw, 7rem);
+            line-height: 0.92;
+            letter-spacing: -0.045em;
+            margin-bottom: 2rem;
+        }
+        .contact h2 .ital { font-style: italic; font-weight: 300; }
+        .contact-lede {
+            font-size: 1.1rem;
+            line-height: 1.65;
+            color: rgba(255,255,255,0.8);
+            max-width: 480px;
+            margin-bottom: 3rem;
+        }
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .contact-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+        .contact-meta-item h5 {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            margin-bottom: 0.75rem;
+            opacity: 0.5;
+        }
+        .contact-meta-item p,
+        .contact-meta-item a {
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+        .contact-meta-item a:hover { color: var(--mustard); }
+
+        /* ═══════════════════════════════════════════════
+           FOOTER
+        ═══════════════════════════════════════════════ */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 3rem 0 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-logo {
+            font-weight: 900;
+            font-size: 1.6rem;
+            letter-spacing: -0.04em;
+        }
+        .footer-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        .footer-links a {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            opacity: 0.7;
+        }
+        .footer-links a:hover { opacity: 1; color: var(--mustard); }
+        .footer-meta {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.78rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        /* ═══════════════════════════════════════════════
+           REVEAL ANIMATIONS
+        ═══════════════════════════════════════════════ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.9s cubic-bezier(0.16,1,0.3,1),
+                        transform 0.9s cubic-bezier(0.16,1,0.3,1);
+        }
+        .reveal.in { opacity: 1; transform: none; }
+        .reveal-d1 { transition-delay: 0.1s; }
+        .reveal-d2 { transition-delay: 0.2s; }
+        .reveal-d3 { transition-delay: 0.3s; }
+
+        /* ═══════════════════════════════════════════════
+           RESPONSIVE
+        ═══════════════════════════════════════════════ */
+        @media (max-width: 1000px) {
+            .container, .container-wide { padding: 0 2rem; }
+            nav { padding: 1.25rem 2rem; }
+            .case { grid-template-columns: 1fr; min-height: auto; }
+            .case-visual { aspect-ratio: 4/3; }
+            .case.reverse { direction: ltr; }
+            .case-info { padding: 3rem 2.5rem; }
+            .skills-grid { grid-template-columns: repeat(2, 1fr); }
+            .news-grid { grid-template-columns: 1fr 1fr; }
+            .about-grid, .work-intro-grid, .exp-header, .skills-header, .news-header { grid-template-columns: 1fr; gap: 1.5rem; }
+            .about-stats { grid-template-columns: 1fr 1fr; gap: 2rem; }
+            .exp-item { grid-template-columns: 0.4fr 1.4fr; gap: 1rem; }
+            .exp-item > *:nth-child(3), .exp-item > *:nth-child(4) { grid-column: span 2; margin-top: 1rem; }
+            .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+            .hero-portrait { min-height: 420px; }
+            .hero-bottom { grid-template-columns: 1fr; gap: 3rem; }
+            .office-strip-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .contact-grid { grid-template-columns: 1fr; gap: 4rem; }
+        }
+        @media (max-width: 640px) {
+            .container, .container-wide { padding: 0 1.5rem; }
+            nav { padding: 1rem 1.5rem; }
+            .nav-menu { display: none; }
+            .hamburger { display: flex; }
+            .hero { padding: 7rem 0 4rem; }
+            .news-grid { grid-template-columns: 1fr; }
+            .skills-grid { grid-template-columns: 1fr; }
+            .about-stats { grid-template-columns: 1fr; }
+            .about, .work-intro, .experience, .skills, .news, .contact { padding: 5rem 0; }
+            .offices { padding: 6rem 0 4rem; }
+            .case-info { padding: 2.5rem 1.5rem; }
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: var(--black);
+            color: var(--white);
+            z-index: 200;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .mobile-menu.open { display: flex; }
+        .mobile-menu ul { list-style: none; }
+        .mobile-menu li { margin-bottom: 1.5rem; }
+        .mobile-menu a {
+            font-family: 'Inter', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+        }
+        .mobile-close {
+            position: absolute;
+            top: 1.5rem; right: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="toggleMenu()">✕</button>
+    <ul>
+        <li><a href="#sobre-mi" onclick="toggleMenu()">Sobre Mí</a></li>
+        <li><a href="#trabajo" onclick="toggleMenu()">Trabajo</a></li>
+        <li><a href="#experiencia" onclick="toggleMenu()">Experiencia</a></li>
+        <li><a href="#lo-que-hago" onclick="toggleMenu()">Lo Que Hago</a></li>
+        <li><a href="#formacion" onclick="toggleMenu()">Formación</a></li>
+        <li><a href="#contacto" onclick="toggleMenu()">Contacto</a></li>
+    </ul>
+</div>
+
+<!-- Navigation -->
+<nav id="navbar">
+    <div class="nav-logo">JEU</div>
+    <ul class="nav-menu">
+        <li><a href="#sobre-mi">Sobre Mí</a></li>
+        <li><a href="#trabajo">Trabajo</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#lo-que-hago">Lo Que Hago</a></li>
+        <li><a href="#formacion">Formación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><span class="nav-lang">ES</span></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+    </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════ -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-eyebrow">
+            <span class="dot"></span>
+            <span>Director Creativo · Estratega de Marca · 2026</span>
+        </div>
+        <div class="hero-grid">
+            <div class="hero-text">
+                <h1>
+                    Estrategia <span class="light">creativa</span><br>
+                    que se convierte<br>
+                    en <span class="light">resultados</span>.
+                </h1>
+                <div class="hero-bottom">
+                    <p class="hero-lede">
+                        Soy <strong>Jorge Ezequiel Uc Vázquez</strong>. Con <strong>10 años</strong> liderando equipos multidisciplinarios he convertido el diseño y el marketing en una herramienta de negocio: <strong>$14M+ MXN</strong> en leads generados, <strong>200+ leads calificados</strong> para sector automotriz, y proyectos inmobiliarios vendidos al <strong>70–100%</strong>.
+                    </p>
+                    <div class="hero-cta-row">
+                        <a href="portafolio_jorge_uc_v2.pdf" download class="btn-block">↓ Descargar CV</a>
+                        <a href="#contacto" class="btn-link">Trabajemos juntos →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-portrait">
+                <span class="hero-portrait-tag">Jorge Ezequiel Uc Vázquez · Mérida 2026</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Marquee -->
+<div class="ticker">
+    <div class="ticker-track">
+        <span>Bancorp</span><span>Capillas Señoriales</span><span>Comonsens</span><span>Carshop</span><span>Aurum Bikes</span><span>Blas Cancún</span><span>Eme Red</span><span>Light Towers</span><span>Pininfarina</span><span>Cementerios del Mar</span>
+        <span>Bancorp</span><span>Capillas Señoriales</span><span>Comonsens</span><span>Carshop</span><span>Aurum Bikes</span><span>Blas Cancún</span><span>Eme Red</span><span>Light Towers</span><span>Pininfarina</span><span>Cementerios del Mar</span>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     OFFICE — Mérida
+═══════════════════════════════════════════════ -->
+<section class="offices">
+    <div class="offices-photo" style="background: radial-gradient(ellipse at 70% 40%, rgba(194,138,31,0.18) 0%, transparent 55%), linear-gradient(180deg, #0a0a0a 0%, #000 100%);"></div>
+    <div class="container">
+        <p class="offices-eyebrow">Base de operaciones</p>
+        <h2>Mérida</h2>
+    </div>
+</section>
+
+<div class="office-strip">
+    <div class="container">
+        <div class="office-strip-grid">
+            <div>
+                <h3>Ubicación</h3>
+                <p>
+                    Jorge Ezequiel Uc Vázquez<br>
+                    Mérida, Yucatán<br>
+                    México<br>
+                    Disponible remoto y presencial
+                </p>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <p>
+                    Hablemos sobre tu próximo<br>
+                    proyecto creativo o estratégico.
+                </p>
+                <a href="#contacto" class="office-view">Iniciar conversación ↗</a>
+            </div>
+            <div>
+                <h3>Redes</h3>
+                <div class="office-socials">
+                    <a href="https://linkedin.com/in/jorge-ezequiel-uc-vazquez-bab496212/" target="_blank" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.95v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm-1.78 13.02h3.55V9H3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.21 0 22.23 0z"/></svg>
+                    </a>
+                    <a href="mailto:jorge@ejemplo.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l9 6 9-6M3 6h18v12H3z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     SOBRE MÍ
+═══════════════════════════════════════════════ -->
+<section id="sobre-mi" class="about">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-label reveal">Sobre Mí</div>
+            <div class="about-body">
+                <p class="reveal">
+                    Soy una compañía creativa de una sola persona — formado por una década entre diseño gráfico, dirección de arte y estrategia de marketing digital. Mi oferta se basa en <strong>experiencias de marca</strong>, <strong>posicionamiento de productos</strong> y <strong>estrategias de conversión</strong>.
+                </p>
+                <p class="reveal reveal-d1">
+                    He liderado equipos de hasta <strong>13 personas</strong> — editores de video, desarrolladores UX/UI, copywriters, analistas de datos, community managers y traffickers — asegurando que cada entregable cumpla con la estrategia de marca y los KPIs del cliente.
+                </p>
+                <p class="reveal reveal-d2">
+                    Mi fortaleza está en la intersección entre <strong>creatividad estratégica, liderazgo de equipos y ejecución orientada a resultados</strong>. Entiendo que diseño y marketing no son disciplinas aisladas, sino herramientas integradas para cumplir objetivos de negocio.
+                </p>
+
+                <div class="about-stats">
+                    <div class="stat-block reveal">
+                        <div class="num">10+</div>
+                        <div class="label">Años de experiencia<br>profesional</div>
+                    </div>
+                    <div class="stat-block reveal reveal-d1">
+                        <div class="num">13+</div>
+                        <div class="label">Personas en mi<br>equipo creativo</div>
+                    </div>
+                    <div class="stat-block reveal reveal-d2">
+                        <div class="num">$14M</div>
+                        <div class="label">MXN en valor de<br>leads generados</div>
+                    </div>
+                    <div class="stat-block reveal reveal-d3">
+                        <div class="num">200+</div>
+                        <div class="label">Leads calificados<br>(automotriz)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     TRABAJO
+═══════════════════════════════════════════════ -->
+<section id="trabajo" class="work-intro">
+    <div class="container">
+        <div class="work-intro-grid">
+            <div class="about-label reveal">Trabajo</div>
+            <h2 class="reveal reveal-d1">
+                Casos que cuentan<br>
+                <span class="ital">cómo se hace.</span>
+            </h2>
+        </div>
+    </div>
+</section>
+
+<section class="case-grid">
+
+    <!-- Carshop -->
+    <article class="case">
+        <div class="case-visual cv-auto">
+            <div class="case-visual-deco">Caso 01 · Automotriz</div>
+            <div class="case-visual-content">
+                Carshop
+                <span class="ital">"Los seminuevos más nuevo"</span>
+            </div>
+        </div>
+        <div class="case-info bg-mustard">
+            <div class="case-award">↗</div>
+            <div class="case-client">Carshop · Bancorp</div>
+            <h3 class="case-title">200+ leads<br>calificados.</h3>
+            <p class="case-desc">
+                Campaña integrada 360° para plataforma de autos seminuevos, competencia directa de Kavak. Dirección creativa en Meta Ads, Google Ads, TikTok Ads y publicidad en TV Azteca durante partidos de la Selección Mexicana.
+            </p>
+            <a href="https://www.facebook.com/carshop.mexico/" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+    <!-- Blas Cancún -->
+    <article class="case reverse">
+        <div class="case-visual cv-blas">
+            <div class="case-visual-deco">Caso 02 · Inmobiliario</div>
+            <div class="case-visual-content">
+                Blas<br>Cancún
+                <span class="ital">Puerto Cancún · Quintana Roo</span>
+            </div>
+        </div>
+        <div class="case-info bg-teal">
+            <div class="case-award">★</div>
+            <div class="case-client">Blas Cancún · Real Estate</div>
+            <h3 class="case-title">Award Winner<br>2025 – 2026.</h3>
+            <p class="case-desc">
+                Departamentos frente al mar con arquitectura residencial de lujo. Reconocimiento internacional: <strong>Central & South America Property Awards</strong> — categoría Residential High Rise Architecture.
+            </p>
+            <a href="https://blascancun.com/" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+    <!-- Eme Red Hospitalaria -->
+    <article class="case">
+        <div class="case-visual cv-eme">
+            <div class="case-visual-deco">Caso 03 · Salud</div>
+            <div class="case-visual-content">
+                Eme Red
+                <span class="ital">Red Hospitalaria · Cancún</span>
+            </div>
+        </div>
+        <div class="case-info bg-forest">
+            <div class="case-award">●</div>
+            <div class="case-client">Eme Red Hospitalaria</div>
+            <h3 class="case-title">100%<br>del proyecto<br>vendido.</h3>
+            <p class="case-desc">
+                Red hospitalaria multi-especialidad con presencia en Cancún y otras ciudades. Campañas integradas de marketing digital que lograron el cierre total del proyecto inmobiliario asociado.
+            </p>
+            <a href="https://www.emered.mx/" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+    <!-- Cementerios del Mar -->
+    <article class="case reverse">
+        <div class="case-visual cv-funeral">
+            <div class="case-visual-deco">Caso 04 · Innovación</div>
+            <div class="case-visual-content">
+                Cementerios<br>del Mar
+                <span class="ital">Producto único en México</span>
+            </div>
+        </div>
+        <div class="case-info bg-plum">
+            <div class="case-award">◆</div>
+            <div class="case-client">Capillas Señoriales</div>
+            <h3 class="case-title">Un producto<br>que no existía.</h3>
+            <p class="case-desc">
+                Perlas funerarias sumergidas en arrecifes memoriales en playas de Mérida y Cancún. Desarrollo y lanzamiento de un producto único en México con impacto ambiental positivo que diferenció a Capillas Señoriales en una industria tradicional.
+            </p>
+            <a href="https://tienda.senoriales.com/cementerios-del-mar/" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+    <!-- Light Towers -->
+    <article class="case">
+        <div class="case-visual cv-light">
+            <div class="case-visual-deco">Caso 05 · Inmobiliario · Pininfarina</div>
+            <div class="case-visual-content">
+                Light<br>Towers
+                <span class="ital">Diseño por Pininfarina</span>
+            </div>
+        </div>
+        <div class="case-info bg-sand">
+            <div class="case-award">◇</div>
+            <div class="case-client">Light Towers · Bancorp</div>
+            <h3 class="case-title">70%<br>del proyecto<br>vendido.</h3>
+            <p class="case-desc">
+                Proyecto inmobiliario con diseño arquitectónico de Pininfarina, firma italiana de renombre mundial. Estrategia creativa de posicionamiento premium en mercado mexicano competitivo.
+            </p>
+            <a href="https://www.facebook.com/light.towers.d.by.pininfarina" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+    <!-- Aurum Bikes -->
+    <article class="case">
+        <div class="case-visual cv-aurum">
+            <div class="case-visual-deco">Caso 06 · Deportivo Premium · Italia → MX</div>
+            <div class="case-visual-content">
+                Aurum
+                <span class="ital">Bikes — Contador & Basso</span>
+            </div>
+        </div>
+        <div class="case-info bg-black">
+            <div class="case-award">◐</div>
+            <div class="case-client">Aurum Bikes · Italia</div>
+            <h3 class="case-title">Introducción al<br>mercado <span class="ital">mexicano.</span></h3>
+            <p class="case-desc">
+                Marca italiana de bicicletas premium de alto rendimiento fundada por los ciclistas profesionales <strong>Alberto Contador</strong> e <strong>Iván Basso</strong>. Lideré la estrategia creativa de introducción al mercado mexicano para sus líneas Magma, Essentia y Manto — posicionando craftsmanship italiano y excelencia deportiva ante ciclistas entusiastas y profesionales.
+            </p>
+            <a href="https://aurumbikes.com/es/" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+    <!-- Acalai Beach -->
+    <article class="case reverse">
+        <div class="case-visual cv-acalai">
+            <div class="case-visual-deco">Caso 07 · Inmobiliario</div>
+            <div class="case-visual-content">
+                Acalai
+                <span class="ital">Beach Residences · Crypto-friendly</span>
+            </div>
+        </div>
+        <div class="case-info bg-sand">
+            <div class="case-award">○</div>
+            <div class="case-client">Acalai Beach Residences</div>
+            <h3 class="case-title">Segmento<br>internacional.</h3>
+            <p class="case-desc">
+                Residencias frente al mar con concepto innovador y apertura a pagos en criptomonedas. Posicionamiento dirigido a compradores internacionales — comunicación bilingüe y narrativa de marca premium.
+            </p>
+            <a href="https://acalaibeach.com.mx/" target="_blank" class="case-cta">Ver caso →</a>
+        </div>
+    </article>
+
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     EXPERIENCIA
+═══════════════════════════════════════════════ -->
+<section id="experiencia" class="experience">
+    <div class="container">
+        <div class="exp-header">
+            <div class="about-label reveal">Experiencia</div>
+            <h2 class="reveal reveal-d1">
+                Diez años. Cuatro empresas.<br>
+                <span class="ital">Una sola trayectoria.</span>
+            </h2>
+        </div>
+
+        <div class="exp-list">
+            <!-- Bancorp -->
+            <div class="exp-item reveal">
+                <div class="exp-period">2023 — Hoy</div>
+                <div class="exp-info">
+                    <h3>Director Creativo</h3>
+                    <p class="company">Bancorp · Mérida, Yucatán</p>
+                </div>
+                <div>
+                    <p class="exp-desc">Liderazgo integral de <strong>13+ personas</strong>: editores de video, desarrolladores UX/UI, copywriters, analistas de datos, community managers y traffickers. Resultados: <strong>200+ leads</strong> en Carshop, <strong>$14M+ MXN</strong> en proyectos inmobiliarios, Light Towers 70% vendido, Blas Cancún ganador de premio internacional.</p>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Meta Ads</span>
+                        <span class="exp-tag">Google Ads</span>
+                        <span class="exp-tag">TikTok Ads</span>
+                        <span class="exp-tag">TV Azteca</span>
+                        <span class="exp-tag">Liderazgo</span>
+                        <span class="exp-tag">HubSpot</span>
+                    </div>
+                </div>
+                <div class="exp-arrow">→</div>
+            </div>
+
+            <!-- Comonsens -->
+            <div class="exp-item reveal">
+                <div class="exp-period">2024</div>
+                <div class="exp-info">
+                    <h3>Líder Creativo</h3>
+                    <p class="company">Comonsens · Mérida, Yucatán</p>
+                </div>
+                <div>
+                    <p class="exp-desc">Agencia de marketing digital especializada en desarrollos inmobiliarios y productos deportivos internacionales. Dirección del equipo de arte y estrategia creativa en la <strong>introducción de Aurum Bikes</strong> — marca italiana de Contador y Basso — al mercado mexicano. Transición progresiva hacia responsabilidades integrales de marketing.</p>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Aurum Bikes</span>
+                        <span class="exp-tag">Dirección de Arte</span>
+                        <span class="exp-tag">Real Estate</span>
+                        <span class="exp-tag">Marketing Digital</span>
+                    </div>
+                </div>
+                <div class="exp-arrow">→</div>
+            </div>
+
+            <!-- Capillas Señoriales -->
+            <div class="exp-item reveal">
+                <div class="exp-period">2022 — 2024</div>
+                <div class="exp-info">
+                    <h3>Líder Creativo</h3>
+                    <p class="company">Capillas Señoriales · Mérida, Yucatán</p>
+                </div>
+                <div>
+                    <p class="exp-desc">Líder Creativo en la empresa funeraria más grande de Guatemala durante su expansión a México. Reposicionamiento integral de marca y desarrollo de <strong>Cementerios del Mar</strong> — producto único en el país que diferenció a la marca en una industria tradicional.</p>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Reposicionamiento</span>
+                        <span class="exp-tag">Innovación de Producto</span>
+                        <span class="exp-tag">Brand Strategy</span>
+                    </div>
+                </div>
+                <div class="exp-arrow">→</div>
+            </div>
+
+            <!-- Consejo de Ciencia -->
+            <div class="exp-item reveal">
+                <div class="exp-period">2016 — 2022</div>
+                <div class="exp-info">
+                    <h3>Diseñador Gráfico & Líder Creativo</h3>
+                    <p class="company">Consejo de Ciencia de Campeche</p>
+                </div>
+                <div>
+                    <p class="exp-desc">Base sólida de carrera profesional en institución pública de ciencia y tecnología. Crecimiento de diseñador a líder del equipo creativo, dominando identidad visual, comunicación institucional y gestión de proyectos.</p>
+                    <div class="exp-tags">
+                        <span class="exp-tag">Adobe Suite</span>
+                        <span class="exp-tag">Identidad Visual</span>
+                        <span class="exp-tag">Editorial</span>
+                        <span class="exp-tag">Liderazgo Creativo</span>
+                    </div>
+                </div>
+                <div class="exp-arrow">→</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     LO QUE HAGO
+═══════════════════════════════════════════════ -->
+<section id="lo-que-hago" class="skills">
+    <div class="container">
+        <div class="skills-header">
+            <div class="about-label reveal">Lo Que Hago</div>
+            <div>
+                <h2 class="reveal reveal-d1">
+                    Cuatro disciplinas.<br>
+                    <span class="ital">Una sola estrategia.</span>
+                </h2>
+                <p class="skills-intro reveal reveal-d2" style="margin-top: 2rem;">
+                    Combino liderazgo, marketing digital, diseño y dominio de herramientas para entregar campañas que cumplen — y superan — los KPIs del cliente.
+                </p>
+            </div>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-cell reveal">
+                <div class="num">01 / Liderazgo</div>
+                <h4>Dirección<br>Creativa &<br>Estratégica</h4>
+                <ul>
+                    <li>Equipos 13+ personas</li>
+                    <li>Construcción de equipos</li>
+                    <li>Mentoría y desarrollo</li>
+                    <li>KPIs y métricas</li>
+                    <li>Toma de decisiones</li>
+                    <li>Gestión multi-proyecto</li>
+                </ul>
+            </div>
+            <div class="skill-cell reveal reveal-d1">
+                <div class="num">02 / Marketing</div>
+                <h4>Marketing<br>Digital de<br>Performance</h4>
+                <ul>
+                    <li>Meta Ads · Facebook & IG</li>
+                    <li>Google Ads</li>
+                    <li>TikTok Ads</li>
+                    <li>Campañas integradas 360°</li>
+                    <li>Google Analytics</li>
+                    <li>Medios tradicionales (TV)</li>
+                </ul>
+            </div>
+            <div class="skill-cell reveal reveal-d2">
+                <div class="num">03 / Diseño</div>
+                <h4>Diseño<br>Visual y<br>Branding</h4>
+                <ul>
+                    <li>Adobe Photoshop</li>
+                    <li>Adobe Illustrator</li>
+                    <li>Premiere Pro</li>
+                    <li>After Effects · InDesign</li>
+                    <li>Identidad visual</li>
+                    <li>Dirección de arte</li>
+                </ul>
+            </div>
+            <div class="skill-cell reveal reveal-d3">
+                <div class="num">04 / Herramientas</div>
+                <h4>CRM y<br>Gestión de<br>Equipos</h4>
+                <ul>
+                    <li>Monday.com · Asana</li>
+                    <li>HubSpot CRM</li>
+                    <li>GoHighLevel</li>
+                    <li>Sicop (Automotriz)</li>
+                    <li>Meta Business Suite</li>
+                    <li>Miami Ad School (Planning)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Industries band -->
+<section class="industries">
+    <div class="container">
+        <p class="industries-eyebrow">Industrias con experiencia</p>
+        <h3>
+            <span class="mustard">Inmobiliario.</span> <span class="ital">Automotriz.</span> Salud.<br>
+            <span class="ital">Servicios funerarios.</span> Institucional.<br>
+            Deportivo <span class="mustard">premium</span> internacional.
+        </h3>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FORMACIÓN
+═══════════════════════════════════════════════ -->
+<section id="formacion" class="news">
+    <div class="container">
+        <div class="news-header">
+            <div class="about-label reveal">Formación</div>
+            <h2 class="reveal reveal-d1">
+                Educación y<br>
+                <span class="ital">capacitación continua.</span>
+            </h2>
+        </div>
+
+        <div class="news-grid">
+            <article class="news-card reveal">
+                <div class="news-img ni-edu1">
+                    <div class="news-img-text">U.G.V.</div>
+                </div>
+                <p class="news-eyebrow">Educación · Licenciatura</p>
+                <h4>Lic. en Diseño Gráfico</h4>
+                <p>Universidad Guadalupe Victoria · Campeche, México · 2017. Formación base en diseño, comunicación visual y tecnología aplicada.</p>
+                <span class="news-link">Trayectoria académica</span>
+            </article>
+
+            <article class="news-card reveal reveal-d1">
+                <div class="news-img ni-edu2">
+                    <div class="news-img-text">Miami<br>Ad School</div>
+                </div>
+                <p class="news-eyebrow">Formación · Reciente</p>
+                <h4>Planning y Estrategia</h4>
+                <p>Miami Ad School, México. Curso especializado en planificación creativa, insights de consumidor y estrategia publicitaria contemporánea.</p>
+                <span class="news-link">Curso completado</span>
+            </article>
+
+            <article class="news-card reveal reveal-d2">
+                <div class="news-img ni-edu3">
+                    <div class="news-img-text">Google ✦ Meta</div>
+                </div>
+                <p class="news-eyebrow">Formación · Asesorías Directas</p>
+                <h4>Capacitación con Google y Meta</h4>
+                <p>Asesorías directas con los equipos oficiales de Google y Meta. Capacitación práctica con plataformas de publicidad digital de las dos principales redes del mundo.</p>
+                <span class="news-link">Capacitación profesional</span>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     CONTACTO
+═══════════════════════════════════════════════ -->
+<section id="contacto" class="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <div>
+                <p class="contact-eyebrow reveal">¿Próximo proyecto?</p>
+                <h2 class="reveal reveal-d1">
+                    Conectemos y<br>
+                    hagamos algo<br>
+                    <span class="ital">grande.</span>
+                </h2>
+                <p class="contact-lede reveal reveal-d2">
+                    Disponible para roles de Director Creativo, Estratega de Marca, consultoría de marca o proyectos de marketing digital de alto impacto.
+                </p>
+                <div class="contact-buttons reveal reveal-d3">
+                    <a href="mailto:jorge@ejemplo.com" class="btn-block">✉ Enviar Correo</a>
+                    <a href="portafolio_jorge_uc_v2.pdf" download class="btn-block dark">↓ Descargar CV</a>
+                </div>
+            </div>
+            <div class="contact-meta">
+                <div class="contact-meta-item reveal">
+                    <h5>Ubicación</h5>
+                    <p>Mérida, Yucatán · México</p>
+                </div>
+                <div class="contact-meta-item reveal reveal-d1">
+                    <h5>LinkedIn</h5>
+                    <a href="https://linkedin.com/in/jorge-ezequiel-uc-vazquez-bab496212/" target="_blank">linkedin.com/in/jorge-ezequiel-uc-vazquez</a>
+                </div>
+                <div class="contact-meta-item reveal reveal-d2">
+                    <h5>Modalidad</h5>
+                    <p>Remoto · Presencial<br>México y LATAM</p>
+                </div>
+                <div class="contact-meta-item reveal reveal-d3">
+                    <h5>Tiempo de respuesta</h5>
+                    <p>Menos de 24 horas</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════ -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-logo">JEU</div>
+            <ul class="footer-links">
+                <li><a href="#sobre-mi">Sobre Mí</a></li>
+                <li><a href="#trabajo">Trabajo</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#lo-que-hago">Lo Que Hago</a></li>
+                <li><a href="#formacion">Formación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="footer-meta">
+            <p>© 2026 Jorge Ezequiel Uc Vázquez. Director Creativo &amp; Estratega de Marca.</p>
+            <p>Mérida, Yucatán · México</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const navbar = document.getElementById('navbar');
+
+    function updateNavOnScroll() {
+        const y = window.scrollY;
+        // Find current section background — use white nav over light sections
+        const sections = document.querySelectorAll('section, .office-strip');
+        let onLight = false;
+        sections.forEach(s => {
+            const r = s.getBoundingClientRect();
+            if (r.top <= 80 && r.bottom > 80) {
+                const bg = getComputedStyle(s).backgroundColor;
+                // Light bg: white-ish (high R+G+B)
+                const m = bg.match(/\d+/g);
+                if (m) {
+                    const sum = parseInt(m[0]) + parseInt(m[1]) + parseInt(m[2]);
+                    if (sum > 600) onLight = true;
+                }
+            }
+        });
+        navbar.classList.toggle('light', onLight);
+    }
+    window.addEventListener('scroll', updateNavOnScroll, { passive: true });
+    updateNavOnScroll();
+
+    function toggleMenu() {
+        document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+            if (e.isIntersecting) {
+                e.target.classList.add('in');
+                io.unobserve(e.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>

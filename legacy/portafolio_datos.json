@@ -1,0 +1,243 @@
+{
+  "perfil": {
+    "nombre": "Jorge Ezequiel Uc Vázquez",
+    "titulo": "Director Creativo & Estratega de Marca",
+    "ubicacion": "Mérida, Yucatán • México",
+    "descripcion": "Director Creativo Senior con 10 años de experiencia liderando equipos multidisciplinarios. Especialista en posicionamiento de marca, generación de leads de alto valor y ejecución de campañas integradas que generan resultados medibles.",
+    "disponibilidad": "Proyectos remotos y presenciales",
+    "email": "tu-email@ejemplo.com",
+    "linkedin": "https://linkedin.com/in/jorge-ezequiel-uc-vazquez-bab496212/",
+    "foto": "https://via.placeholder.com/320x384?text=Jorge+Uc"
+  },
+  "estadisticas": {
+    "anios_experiencia": "10+",
+    "personas_lideradas": "13+",
+    "leads_generados": "$14M+"
+  },
+  "experiencia": [
+    {
+      "id": 1,
+      "titulo": "Director Creativo",
+      "empresa": "Bancorp",
+      "ubicacion": "Mérida, Yucatán",
+      "fecha_inicio": "Junio 2023",
+      "fecha_fin": "Presente",
+      "duracion": "23 meses",
+      "color": "blue",
+      "descripcion": "Liderazgo integral de equipos creativos y de marketing. Dirijo 13+ personas incluyendo editores de video, desarrolladores UX/UI, copywriters, analistas de datos y especialistas en publicidad digital.",
+      "logros": [
+        {
+          "proyecto": "Carshop - Automotriz",
+          "resultado": "200+ leads calificados"
+        },
+        {
+          "proyecto": "Proyectos Inmobiliarios",
+          "resultado": "$14M+ en valor de leads"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "Líder Creativo",
+      "empresa": "Capillas Señoriales Corporación de Servicio",
+      "ubicacion": "Mérida, Yucatán",
+      "fecha_inicio": "Julio 2022",
+      "fecha_fin": "Marzo 2024",
+      "duracion": "20 meses",
+      "color": "purple",
+      "descripcion": "Líder Creativo en empresa funeraria más grande de Guatemala. Supervisé generación de contenidos y lideré reposicionamiento de marca en mercado mexicano.",
+      "logros": [
+        {
+          "proyecto": "Posicionamiento de Marca",
+          "resultado": "Una de las mejores opciones en servicios funerarios"
+        },
+        {
+          "proyecto": "Innovación",
+          "resultado": "Cementerios del Mar (perlas funerarias)"
+        },
+        {
+          "proyecto": "Penetración de Mercado",
+          "resultado": "Expansión exitosa en México"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "Líder Creativo",
+      "empresa": "Comonsens",
+      "ubicacion": "Mérida, Yucatán",
+      "fecha_inicio": "Marzo 2024",
+      "fecha_fin": "Junio 2024",
+      "duracion": "3-4 meses",
+      "color": "green",
+      "descripcion": "Agencia de marketing digital especializada en desarrollos inmobiliarios. Dirección de equipo de arte y transición a responsabilidades de marketing. Inicio de carrera como mercadólogo."
+    },
+    {
+      "id": 4,
+      "titulo": "Diseñador Gráfico & Líder de Equipo Creativo",
+      "empresa": "Consejo de Ciencia de Campeche",
+      "ubicacion": "Campeche",
+      "fecha_inicio": "2016",
+      "fecha_fin": "Julio 2022",
+      "duracion": "6+ años",
+      "color": "orange",
+      "descripcion": "Punto de partida de carrera profesional. Diseño gráfico para comunicación institucional y liderazgo progresivo del equipo creativo. Base sólida en diseño gráfico y gestión creativa."
+    }
+  ],
+  "proyectos": [
+    {
+      "id": 1,
+      "nombre": "Carshop",
+      "subtitulo": "Automotriz",
+      "categoria": "Campaña de Marketing",
+      "descripcion": "Plataforma de venta de autos seminuevos con presencia en múltiples sucursales en México. Competencia directa de Kavak.",
+      "estrategia": "Campañas integradas en Meta Ads, Google Ads, TikTok Ads y TV Azteca (partidos de la selección mexicana)",
+      "resultado": "200+ leads calificados",
+      "resultado_tipo": "leads",
+      "color": "red",
+      "enlace": "https://www.facebook.com/carshop.mexico/"
+    },
+    {
+      "id": 2,
+      "nombre": "Blas Cancún",
+      "subtitulo": "Proyecto Inmobiliario de Lujo",
+      "categoria": "Inmobiliario",
+      "descripcion": "Departamentos frente al mar en Puerto Cancún con arquitectura de lujo.",
+      "estrategia": "Posicionamiento de marca y marketing digital integrado",
+      "resultado": "Award Winner 2025-2026 - Central & South America Property Awards",
+      "resultado_tipo": "reconocimiento",
+      "color": "cyan",
+      "enlace": "https://blascancun.com/"
+    },
+    {
+      "id": 3,
+      "nombre": "Eme Red Hospitalaria",
+      "subtitulo": "Red Hospitalaria Integral",
+      "categoria": "Salud",
+      "descripcion": "Red hospitalaria con múltiples especialidades y servicios médicos de calidad.",
+      "estrategia": "Campañas de marketing digital integradas y generación de leads",
+      "resultado": "100% del proyecto vendido",
+      "resultado_tipo": "venta",
+      "color": "green",
+      "enlace": "https://www.emered.mx/"
+    },
+    {
+      "id": 4,
+      "nombre": "Light Towers",
+      "subtitulo": "Proyecto Inmobiliario",
+      "categoria": "Inmobiliario",
+      "descripcion": "Proyecto inmobiliario con diseño arquitectónico de Pininfarina.",
+      "estrategia": "Posicionamiento exitoso en mercado",
+      "resultado": "70% del proyecto vendido",
+      "resultado_tipo": "venta",
+      "color": "amber",
+      "enlace": "https://www.facebook.com/light.towers.d.by.pininfarina"
+    },
+    {
+      "id": 5,
+      "nombre": "Cementerios del Mar",
+      "subtitulo": "Producto Innovador en Servicios Funerarios",
+      "categoria": "Innovación",
+      "descripcion": "Servicio innovador de perlas funerarias sumergidas en arrecifes memoriales en playas de Mérida y Cancún. Impacto ambiental positivo y diferenciación de marca.",
+      "estrategia": "Desarrollo de producto innovador y diferenciación de marca",
+      "resultado": "Posicionamiento como empresa innovadora en sector funerario",
+      "resultado_tipo": "innovacion",
+      "color": "indigo",
+      "enlace": "https://tienda.senoriales.com/cementerios-del-mar/"
+    },
+    {
+      "id": 6,
+      "nombre": "Cardinal Wellness Community",
+      "subtitulo": "Proyecto Wellness Lifestyle",
+      "categoria": "Inmobiliario",
+      "descripcion": "Proyecto inmobiliario con enfoque en wellness y lifestyle.",
+      "resultado": "Generación de leads calificados",
+      "color": "pink",
+      "enlace": "https://www.facebook.com/profile.php?id=100083278003347"
+    },
+    {
+      "id": 7,
+      "nombre": "Acalai Beach",
+      "subtitulo": "Residencias Beachfront",
+      "categoria": "Inmobiliario",
+      "descripcion": "Residencias beachfront con amenidades premium.",
+      "resultado": "Posicionamiento en mercado de lujo",
+      "color": "teal",
+      "enlace": "https://acalaibeach.com.mx/"
+    }
+  ],
+  "habilidades": {
+    "liderazgo": [
+      "Liderazgo de equipos multidisciplinarios (13+ personas)",
+      "Gestión de equipos creativos y de marketing",
+      "Construcción de equipos desde cero",
+      "Toma de decisiones estratégica",
+      "Mentoría y desarrollo de talento"
+    ],
+    "marketing_digital": [
+      "Meta Ads (Facebook, Instagram)",
+      "Google Ads y Google Analytics",
+      "TikTok Ads",
+      "Campañas integradas multicanal",
+      "Estrategia de contenido orgánico",
+      "Análisis de KPIs y ROI",
+      "Community management"
+    ],
+    "diseno_creatividad": [
+      "Adobe Photoshop, Illustrator, Premiere Pro",
+      "Adobe After Effects, InDesign",
+      "Identidad visual y branding",
+      "Diseño editorial y comunicación visual",
+      "Dirección de arte",
+      "Concepto creativo y estrategia visual"
+    ],
+    "herramientas": [
+      "Asana, Monday.com (Gestión de proyectos)",
+      "HubSpot, GoHighLevel, Sicop (CRM)",
+      "Google Analytics, Meta Business Suite",
+      "Integraciones de redes sociales",
+      "Automatización de marketing"
+    ]
+  },
+  "educacion": [
+    {
+      "titulo": "Licenciatura en Diseño Gráfico",
+      "institucion": "Universidad Guadalupe Victoria",
+      "ubicacion": "Campeche, México"
+    },
+    {
+      "titulo": "Planning y Estrategia",
+      "institucion": "Miami Ad School, México",
+      "tipo": "Curso especializado",
+      "fecha": "Reciente"
+    },
+    {
+      "titulo": "Asesorías Especializadas",
+      "institucion": "Google y Meta",
+      "tipo": "Formación directa con equipos de plataformas"
+    }
+  ],
+  "idiomas": [
+    {
+      "idioma": "Español",
+      "nivel": "Nativo"
+    }
+  ],
+  "colores": {
+    "primario": "#2563eb",
+    "primario_oscuro": "#1e40af",
+    "texto_oscuro": "#0f172a",
+    "texto_claro": "#64748b",
+    "fondo_claro": "#f8fafc",
+    "fondo_blanco": "#ffffff",
+    "borde": "#e2e8f0",
+    "exito": "#10b981",
+    "advertencia": "#f59e0b",
+    "info": "#06b6d4"
+  },
+  "redes_sociales": {
+    "linkedin": "https://linkedin.com/in/jorge-ezequiel-uc-vazquez-bab496212/",
+    "facebook": "https://www.facebook.com/jorge.uc.vazquez"
+  },
+  "resumen_ejecutivo": "Jorge Ezequiel Uc Vázquez es un Director Creativo Senior con una trayectoria de 10 años en liderazgo creativo, diseño gráfico y marketing digital. Su experiencia abarca múltiples industrias (funeraria, inmobiliaria, automotriz, salud) y demuestra capacidad comprobada para liderar equipos de 13+ personas, generar resultados medibles ($14M+ en leads, 200+ leads calificados), posicionar marcas en mercados competitivos, desarrollar productos innovadores y ejecutar campañas integradas multicanal con ROI positivo."
+}
